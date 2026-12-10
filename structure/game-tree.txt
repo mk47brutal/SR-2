@@ -1,0 +1,713 @@
+Folder PATH listing for volume New Volume
+Volume serial number is C04B-08A3
+E:\STEAMLIBRARY\STEAMAPPS\COMMON\SAINTS ROW 2
+|   anims.vpp_pc
+|   audio.vpp_pc
+|   binkw32.dll
+|   bitmaps_pc
+|   chunks1.vpp_pc
+|   chunks2.vpp_pc
+|   chunks3.vpp_pc
+|   chunks4.vpp_pc
+|   city_load.vpp_pc
+|   common.vpp_pc
+|   cutscenes.vpp_pc
+|   d3d9.dll
+|   debug.txt
+|   DFEngine.dll
+|   DFEngine.pdb
+|   discord_game_sdk.dll
+|   gamecontrollerdb.txt
+|   Gibbed.SaintsRow2.Resolution.exe
+|   hmaps.vpp_pc
+|   installscript.vdf
+|   juiced.ini
+|   JuicedSteamXDel.bat
+|   license-exception.txt
+|   license.txt
+|   loose.txt
+|   meshes.vpp_pc
+|   music1.vpp_pc
+|   music2.vpp_pc
+|   music3.vpp_pc
+|   music4.vpp_pc
+|   patch.vpp_pc
+|   pegs.vpp_pc
+|   preload.tbl
+|   preload_anim.tbl
+|   readme.txt
+|   ReadmeCz.txt
+|   ReadmeDa.txt
+|   ReadmeDu.txt
+|   ReadmeEn.txt
+|   ReadmeFr.txt
+|   ReadmeGe.txt
+|   ReadmeIt.txt
+|   ReadmePl.txt
+|   ReadmeRu.txt
+|   ReadmeSp.txt
+|   ReadmeSw.txt
+|   request.log
+|   ReShade.ini
+|   ReShade.log
+|   ReShadePreset.ini
+|   response.log
+|   SDL3.dll
+|   shaders_pc
+|   SR2_pc.exe
+|   SR2_pc.exe.bak
+|   sr2_pc_unpatched.exe
+|   steam_appid.txt
+|   textures.vpp_pc
+|   third_party_notices.txt
+|   trace.txt
+|   voice_pc
+|   
++---data
+|   \---DFEngine
+|       |   engine.var
+|       |   
+|       \---cache
+|           |   objects.dfo
+|           |   
+|           \---data
+|               +---Default
+|               |       Default.tga
+|               |       df.dat
+|               |       
+|               \---tiger
+|                       df.dat
+|                       tiger.x
+|                       
++---DirectX
+|       Apr2005_d3dx9_25_x64.cab
+|       Apr2005_d3dx9_25_x86.cab
+|       Apr2006_d3dx9_30_x64.cab
+|       Apr2006_d3dx9_30_x86.cab
+|       Apr2006_MDX1_x86.cab
+|       Apr2006_MDX1_x86_Archive.cab
+|       Apr2006_XACT_x64.cab
+|       Apr2006_XACT_x86.cab
+|       Apr2006_xinput_x64.cab
+|       Apr2006_xinput_x86.cab
+|       APR2007_d3dx10_33_x64.cab
+|       APR2007_d3dx10_33_x86.cab
+|       APR2007_d3dx9_33_x64.cab
+|       APR2007_d3dx9_33_x86.cab
+|       APR2007_XACT_x64.cab
+|       APR2007_XACT_x86.cab
+|       APR2007_xinput_x64.cab
+|       APR2007_xinput_x86.cab
+|       Aug2005_d3dx9_27_x64.cab
+|       Aug2005_d3dx9_27_x86.cab
+|       AUG2006_XACT_x64.cab
+|       AUG2006_XACT_x86.cab
+|       AUG2006_xinput_x64.cab
+|       AUG2006_xinput_x86.cab
+|       AUG2007_d3dx10_35_x64.cab
+|       AUG2007_d3dx10_35_x86.cab
+|       AUG2007_d3dx9_35_x64.cab
+|       AUG2007_d3dx9_35_x86.cab
+|       AUG2007_XACT_x64.cab
+|       AUG2007_XACT_x86.cab
+|       Aug2008_d3dx10_39_x64.cab
+|       Aug2008_d3dx10_39_x86.cab
+|       Aug2008_d3dx9_39_x64.cab
+|       Aug2008_d3dx9_39_x86.cab
+|       Aug2008_XACT_x64.cab
+|       Aug2008_XACT_x86.cab
+|       Aug2008_XAudio_x64.cab
+|       Aug2008_XAudio_x86.cab
+|       BDANT.cab
+|       BDAXP.cab
+|       Dec2005_d3dx9_28_x64.cab
+|       Dec2005_d3dx9_28_x86.cab
+|       DEC2006_d3dx10_00_x64.cab
+|       DEC2006_d3dx10_00_x86.cab
+|       DEC2006_d3dx9_32_x64.cab
+|       DEC2006_d3dx9_32_x86.cab
+|       DEC2006_XACT_x64.cab
+|       DEC2006_XACT_x86.cab
+|       DSETUP.dll
+|       dsetup32.dll
+|       dxdllreg_x86.cab
+|       dxnt.cab
+|       DXSETUP.exe
+|       dxupdate.cab
+|       Feb2005_d3dx9_24_x64.cab
+|       Feb2005_d3dx9_24_x86.cab
+|       Feb2006_d3dx9_29_x64.cab
+|       Feb2006_d3dx9_29_x86.cab
+|       Feb2006_XACT_x64.cab
+|       Feb2006_XACT_x86.cab
+|       FEB2007_XACT_x64.cab
+|       FEB2007_XACT_x86.cab
+|       Jun2005_d3dx9_26_x64.cab
+|       Jun2005_d3dx9_26_x86.cab
+|       JUN2006_XACT_x64.cab
+|       JUN2006_XACT_x86.cab
+|       JUN2007_d3dx10_34_x64.cab
+|       JUN2007_d3dx10_34_x86.cab
+|       JUN2007_d3dx9_34_x64.cab
+|       JUN2007_d3dx9_34_x86.cab
+|       JUN2007_XACT_x64.cab
+|       JUN2007_XACT_x86.cab
+|       Jun2008_d3dx10_38_x64.cab
+|       Jun2008_d3dx10_38_x86.cab
+|       Jun2008_d3dx9_38_x64.cab
+|       Jun2008_d3dx9_38_x86.cab
+|       Jun2008_X3DAudio_x64.cab
+|       Jun2008_X3DAudio_x86.cab
+|       Jun2008_XACT_x64.cab
+|       Jun2008_XACT_x86.cab
+|       Jun2008_XAudio_x64.cab
+|       Jun2008_XAudio_x86.cab
+|       Mar2008_d3dx10_37_x64.cab
+|       Mar2008_d3dx10_37_x86.cab
+|       Mar2008_d3dx9_37_x64.cab
+|       Mar2008_d3dx9_37_x86.cab
+|       Mar2008_X3DAudio_x64.cab
+|       Mar2008_X3DAudio_x86.cab
+|       Mar2008_XACT_x64.cab
+|       Mar2008_XACT_x86.cab
+|       Mar2008_XAudio_x64.cab
+|       Mar2008_XAudio_x86.cab
+|       Nov2007_d3dx10_36_x64.cab
+|       Nov2007_d3dx10_36_x86.cab
+|       Nov2007_d3dx9_36_x64.cab
+|       Nov2007_d3dx9_36_x86.cab
+|       NOV2007_X3DAudio_x64.cab
+|       NOV2007_X3DAudio_x86.cab
+|       NOV2007_XACT_x64.cab
+|       NOV2007_XACT_x86.cab
+|       Oct2005_xinput_x64.cab
+|       Oct2005_xinput_x86.cab
+|       OCT2006_d3dx9_31_x64.cab
+|       OCT2006_d3dx9_31_x86.cab
+|       OCT2006_XACT_x64.cab
+|       OCT2006_XACT_x86.cab
+|       
++---Juiced
+|   +---CrashDumps
+|   |       DMPSHERE
+|   |       sr2_pc.exe.20260716201412.dmp
+|   |       sr2_pc.exe.20260716201412.log
+|   |       sr2_pc.exe.20260716201507.dmp
+|   |       sr2_pc.exe.20260716201507.log
+|   |       sr2_pc.exe.20260716201530.dmp
+|   |       sr2_pc.exe.20260716201530.log
+|   |       sr2_pc.exe.20260716201609.dmp
+|   |       sr2_pc.exe.20260716201609.log
+|   |       sr2_pc.exe.20260716201718.dmp
+|   |       sr2_pc.exe.20260716201718.log
+|   |       sr2_pc.exe.20260802002126.dmp
+|   |       sr2_pc.exe.20260802002126.log
+|   |       
+|   \---logs
+|           debug.20260716201412.log
+|           debug.20260716201507.log
+|           debug.20260716201530.log
+|           debug.20260716201609.log
+|           debug.20260802002126.log
+|           LOGSHERE
+|           
++---Microsoft.VC80.CRT
+|       Microsoft.VC80.CRT.manifest
+|       msvcm80.dll
+|       msvcp80.dll
+|       msvcr80.dll
+|       
++---Mods
+|   +---JUICED - Animations
+|   |       br08_01_bus2_3.anim_pc
+|   |       br08_01_bus3_3.anim_pc
+|   |       br08_01_bus3_6.anim_pc
+|   |       cust_cs_chse_hair_face.anim_pc
+|   |       cust_cs_stnd.anim_pc
+|   |       gml1_1h_pt.anim_pc
+|   |       gml1_1h_sd_topt.anim_pc
+|   |       gml1_ak_jm_air.anim_pc
+|   |       gml1_ak_jm_jump.anim_pc
+|   |       gml1_ak_jm_land.anim_pc
+|   |       gml1_ak_pt.anim_pc
+|   |       gml1_ak_sd_topt.anim_pc
+|   |       gml1_bs_pt.anim_pc
+|   |       gml1_bs_pt_to_sd.anim_pc
+|   |       gml1_bs_sd_topt.anim_pc
+|   |       gml1_bs_uniq_slp.anim_pc
+|   |       gml1_face_angry.anim_pc
+|   |       gml1_face_blank.anim_pc
+|   |       gml1_face_death.anim_pc
+|   |       gml1_face_death_b.anim_pc
+|   |       gml1_face_disgusted.anim_pc
+|   |       gml1_face_dopey.anim_pc
+|   |       gml1_face_evil.anim_pc
+|   |       gml1_face_fearful.anim_pc
+|   |       gml1_face_grumpy.anim_pc
+|   |       gml1_face_happy.anim_pc
+|   |       gml1_face_haughty.anim_pc
+|   |       gml1_face_inebriated.anim_pc
+|   |       gml1_face_insane.anim_pc
+|   |       gml1_face_joyful.anim_pc
+|   |       gml1_face_mellow.anim_pc
+|   |       gml1_face_pain.anim_pc
+|   |       gml1_face_pain_b.anim_pc
+|   |       gml1_face_pain_c.anim_pc
+|   |       gml1_face_quizzical.anim_pc
+|   |       gml1_face_roguish.anim_pc
+|   |       gml1_face_sad.anim_pc
+|   |       gml1_face_scared.anim_pc
+|   |       gml1_face_sleepy.anim_pc
+|   |       gml1_face_smarmy.anim_pc
+|   |       gml1_face_sneer.anim_pc
+|   |       gml1_face_surprised.anim_pc
+|   |       gml1_mng_cr_fire.anim_pc
+|   |       gml1_mng_cr_relmv.anim_pc
+|   |       gml1_mng_cr_rload.anim_pc
+|   |       gml1_mng_cr_to_rd.anim_pc
+|   |       gml1_mng_jm_air.anim_pc
+|   |       gml1_mng_jm_jump.anim_pc
+|   |       gml1_mng_jm_land.anim_pc
+|   |       gml1_mng_pt.anim_pc
+|   |       gml1_mng_rd_fire.anim_pc
+|   |       gml1_mng_rd_to_sd.anim_pc
+|   |       gml1_mng_relmv.anim_pc
+|   |       gml1_mng_sd_to_pt.anim_pc
+|   |       gml1_psd_pt.anim_pc
+|   |       gml1_psd_relmv.anim_pc
+|   |       gml1_psd_sd_topt.anim_pc
+|   |       gml1_ps_pt.anim_pc
+|   |       gml1_ps_sd_topt.anim_pc
+|   |       gml1_rl_jog.anim_pc
+|   |       gml1_rl_pt.anim_pc
+|   |       gml1_rl_sd_topt.anim_pc
+|   |       gml1_rl_sd_torun.anim_pc
+|   |       gml1_rl_sd_towlk.anim_pc
+|   |       Juiced.png
+|   |       mod.ini
+|   |       ro02_02_swo1_5.anim_pc
+|   |       ro02_02_swo2_5.anim_pc
+|   |       ro02_02_swo3_5.anim_pc
+|   |       ro02_02_swo4_5.anim_pc
+|   |       
+|   +---JUICED - Chunk Fixes
+|   |       Juiced.png
+|   |       mod.ini
+|   |       sr2_chunk059.chunk_pc
+|   |       sr2_chunk071.chunk_pc
+|   |       sr2_chunk072.chunk_pc
+|   |       sr2_chunk082.chunk_pc
+|   |       sr2_chunk093.chunk_pc
+|   |       sr2_chunk093_alt.chunk_pc
+|   |       sr2_chunk095.chunk_pc
+|   |       sr2_chunk116.chunk_pc
+|   |       sr2_mp_lobby02.chunk_pc
+|   |       sr2_mp_lobby03.chunk_pc
+|   |       sr2_mp_lobbytut.chunk_pc
+|   |       sr2_skybox.chunk_pc
+|   |       sr2_skybox.g_chunk_pc
+|   |       sr2_ug_chunk095_ub02.chunk_pc
+|   |       sr2_ug_chunk104_st_hq3.chunk_pc
+|   |       sr2_ug_chunk159_malla.chunk_pc
+|   |       
+|   +---JUICED - Credits
+|   |       credits.lua
+|   |       credits.xtbl
+|   |       Juiced.png
+|   |       mod.ini
+|   |       
+|   +---JUICED - Fixed Moon Skybox
+|   |       sr2_skybox.chunk_pc
+|   |       sr2_skybox.g_chunk_pc
+|   |       
+|   +---JUICED - FPS Camera
+|   |       camera_fpss.xtbl
+|   |       
+|   +---JUICED - Lua Libraries
+|   |       Juiced.png
+|   |       juiced_vint_lib.lua
+|   |       mod.ini
+|   |       mouse_ui.lua
+|   |       
+|   +---JUICED - Model Fixes
+|   |       bong.smesh_pc
+|   |       cs_beer.cmesh_pc
+|   |       cs_beerbong.cmesh_pc
+|   |       cs_tracing_paper.cmesh_pc
+|   |       cs_wineglass.cmesh_pc
+|   |       ctscn_tsse01-01_wine.effect_pc
+|   |       p_bong.smesh_pc
+|   |       
+|   +---JUICED - Shaders
+|   |       bb-additivedecal1_s.fxo_pc
+|   |       bb-blend1-ns_c.fxo_pc
+|   |       bb-blend1-ns_mc.fxo_pc
+|   |       bb-blend1-ns_ms.fxo_pc
+|   |       bb-blend1-ns_s.fxo_pc
+|   |       bb-blend1_c.fxo_pc
+|   |       bb-blend1_mc.fxo_pc
+|   |       bb-blend1_ms.fxo_pc
+|   |       bb-blend1_s.fxo_pc
+|   |       bb-blend2-ns_c.fxo_pc
+|   |       bb-blend2-ns_mc.fxo_pc
+|   |       bb-blend2-ns_ms.fxo_pc
+|   |       bb-blend2-ns_s.fxo_pc
+|   |       bb-blend2_c.fxo_pc
+|   |       bb-blend2_mc.fxo_pc
+|   |       bb-blend2_ms.fxo_pc
+|   |       bb-blend2_s.fxo_pc
+|   |       bb-blendsimple1_c.fxo_pc
+|   |       bb-blendsimple1_mc.fxo_pc
+|   |       bb-blendsimple1_ms.fxo_pc
+|   |       bb-blendsimple1_s.fxo_pc
+|   |       bb-blendsimple2_c.fxo_pc
+|   |       bb-blendsimple2_mc.fxo_pc
+|   |       bb-blendsimple2_ms.fxo_pc
+|   |       bb-blendsimple2_s.fxo_pc
+|   |       bb-blendsimple3_c.fxo_pc
+|   |       bb-blendsimple3_mc.fxo_pc
+|   |       bb-blendsimple3_ms.fxo_pc
+|   |       bb-blendsimple3_s.fxo_pc
+|   |       bb-blendsimple4_c.fxo_pc
+|   |       bb-blendsimple4_mc.fxo_pc
+|   |       bb-blendsimple4_ms.fxo_pc
+|   |       bb-blendsimple4_s.fxo_pc
+|   |       bb-cloth1_c.fxo_pc
+|   |       bb-cloth1_mc.fxo_pc
+|   |       bb-cloth1_ms.fxo_pc
+|   |       bb-cloth1_s.fxo_pc
+|   |       bb-cloth2_c.fxo_pc
+|   |       bb-cloth2_mc.fxo_pc
+|   |       bb-cloth2_ms.fxo_pc
+|   |       bb-cloth2_s.fxo_pc
+|   |       bb-decal1_ms.fxo_pc
+|   |       bb-decal1_s.fxo_pc
+|   |       bb-flatreflect1_c.fxo_pc
+|   |       bb-flatreflect1_mc.fxo_pc
+|   |       bb-flatreflect1_s.fxo_pc
+|   |       bb-floatingdecal1_ms.fxo_pc
+|   |       bb-floatingdecal1_s.fxo_pc
+|   |       bb-glass1_c.fxo_pc
+|   |       bb-glass1_s.fxo_pc
+|   |       bb-glass3_c.fxo_pc
+|   |       bb-glass3_mc.fxo_pc
+|   |       bb-glass3_ms.fxo_pc
+|   |       bb-glass3_s.fxo_pc
+|   |       bb-makeup1_c.fxo_pc
+|   |       bb-makeup1_mc.fxo_pc
+|   |       bb-moon_s.fxo_pc
+|   |       bb-parallax1_c.fxo_pc
+|   |       bb-parallax1_mc.fxo_pc
+|   |       bb-parallax1_ms.fxo_pc
+|   |       bb-parallax1_s.fxo_pc
+|   |       bb-simple1_c.fxo_pc
+|   |       bb-simple1_mc.fxo_pc
+|   |       bb-simple1_ms.fxo_pc
+|   |       bb-simple1_s.fxo_pc
+|   |       bb-simple2_ms.fxo_pc
+|   |       bb-simple2_s.fxo_pc
+|   |       bb-simpledecal1_c.fxo_pc
+|   |       bb-simpledecal1_mc.fxo_pc
+|   |       bb-simpledecal1_ms.fxo_pc
+|   |       bb-simpledecal1_s.fxo_pc
+|   |       bb-simplediffusedecal_c.fxo_pc
+|   |       bb-simplediffusedecal_mc.fxo_pc
+|   |       bb-simplediffusedecal_ms.fxo_pc
+|   |       bb-simplediffusedecal_s.fxo_pc
+|   |       bb-standard-ns_c.fxo_pc
+|   |       bb-standard-ns_mc.fxo_pc
+|   |       bb-standard-ns_ms.fxo_pc
+|   |       bb-standard-ns_s.fxo_pc
+|   |       bb-standard_c.fxo_pc
+|   |       bb-standard_mc.fxo_pc
+|   |       bb-standard_ms.fxo_pc
+|   |       bb-standard_s.fxo_pc
+|   |       bb-street1_s.fxo_pc
+|   |       bb-streetsimple1_c.fxo_pc
+|   |       bb-streetsimple1_mc.fxo_pc
+|   |       bb-streetsimple1_ms.fxo_pc
+|   |       bb-streetsimple1_s.fxo_pc
+|   |       bb-sun1_s.fxo_pc
+|   |       bb-tagging1_s.fxo_pc
+|   |       bb-tattoo1_c.fxo_pc
+|   |       bb-tattoo1_mc.fxo_pc
+|   |       bb-tod-window1_s.fxo_pc
+|   |       bb-tod-window3_juiced_s.fxo_pc
+|   |       bb-tod-window3_s.fxo_pc
+|   |       bb-tod-window4_ms.fxo_pc
+|   |       bb-tod-window4_s.fxo_pc
+|   |       bb-treeleaves_s.fxo_pc
+|   |       bb-treetrunk_s.fxo_pc
+|   |       Juiced.png
+|   |       mod.ini
+|   |       shaders_pc
+|   |       sr-twotonediffuse_c.fxo_pc
+|   |       sr-twotonediffuse_mc.fxo_pc
+|   |       sr-twotonediffuse_ms.fxo_pc
+|   |       sr-twotonediffuse_s.fxo_pc
+|   |       sr2-hair2_c.fxo_pc
+|   |       sr2-hair2_mc.fxo_pc
+|   |       sr2-hair2_ms.fxo_pc
+|   |       sr2-hair2_s.fxo_pc
+|   |       sr2-hair3_c.fxo_pc
+|   |       sr2-hair3_mc.fxo_pc
+|   |       sr2-hair3_ms.fxo_pc
+|   |       sr2-hair3_s.fxo_pc
+|   |       sr2-illumscroll1_c.fxo_pc
+|   |       sr2-illumscroll1_mc.fxo_pc
+|   |       sr2-illumscroll1_ms.fxo_pc
+|   |       sr2-illumscroll1_s.fxo_pc
+|   |       sr2-mptagging_c.fxo_pc
+|   |       sr2-mptagging_mc.fxo_pc
+|   |       sr2-mptagging_ms.fxo_pc
+|   |       sr2-mptagging_s.fxo_pc
+|   |       sr2-rampingdecal1_ms.fxo_pc
+|   |       sr2-rampingdecal1_s.fxo_pc
+|   |       sr2-simple-tod-window4_c.fxo_pc
+|   |       sr2-simple-tod-window4_mc.fxo_pc
+|   |       sr2-simple-tod-window4_ms.fxo_pc
+|   |       sr2-simple-tod-window4_s.fxo_pc
+|   |       sr2-simplescroll1_c.fxo_pc
+|   |       sr2-simplescroll1_mc.fxo_pc
+|   |       sr2-simplescroll1_ms.fxo_pc
+|   |       sr2-simplescroll1_s.fxo_pc
+|   |       sr2-simplesign_c.fxo_pc
+|   |       sr2-simplesign_mc.fxo_pc
+|   |       sr2-simplesign_ms.fxo_pc
+|   |       sr2-simplesign_s.fxo_pc
+|   |       sr2-skin1_c.fxo_pc
+|   |       sr2-skin1_mc.fxo_pc
+|   |       sr2-skyboxmountains1_s.fxo_pc
+|   |       sr2-twotonediffusedecal_c.fxo_pc
+|   |       sr2-twotonediffusedecal_mc.fxo_pc
+|   |       sr2-twotonediffusedecal_ms.fxo_pc
+|   |       sr2-twotonediffusedecal_s.fxo_pc
+|   |       sr2-water3_s.fxo_pc
+|   |       
+|   +---JUICED - Strings
+|   |       Juiced.png
+|   |       juiced_CH.cxt
+|   |       juiced_CH.le_strings
+|   |       juiced_CZ.cxt
+|   |       juiced_CZ.le_strings
+|   |       juiced_DE.cxt
+|   |       juiced_DE.le_strings
+|   |       juiced_DK.cxt
+|   |       juiced_DK.le_strings
+|   |       juiced_ES.cxt
+|   |       juiced_ES.le_strings
+|   |       juiced_FR.cxt
+|   |       juiced_FR.le_strings
+|   |       juiced_IT.cxt
+|   |       juiced_IT.le_strings
+|   |       juiced_JP.cxt
+|   |       juiced_JP.le_strings
+|   |       juiced_NL.cxt
+|   |       juiced_NL.le_strings
+|   |       juiced_PL.cxt
+|   |       juiced_PL.le_strings
+|   |       juiced_RU.cxt
+|   |       juiced_RU.le_strings
+|   |       juiced_SE.cxt
+|   |       juiced_SE.le_strings
+|   |       juiced_SK.cxt
+|   |       juiced_SK.le_strings
+|   |       juiced_US.cxt
+|   |       juiced_US.le_strings
+|   |       mod.ini
+|   |       patch_ch.le_strings
+|   |       patch_cz.le_strings
+|   |       patch_de.le_strings
+|   |       patch_dk.le_strings
+|   |       patch_es.le_strings
+|   |       patch_fr.le_strings
+|   |       patch_it.le_strings
+|   |       patch_jp.le_strings
+|   |       patch_nl.le_strings
+|   |       patch_pl.le_strings
+|   |       patch_ru.le_strings
+|   |       patch_se.le_strings
+|   |       patch_sk.le_strings
+|   |       patch_us.le_strings
+|   |       platform_PC_FR.cxt
+|   |       static_FR.cxt
+|   |       voice_scripts_FR.cxt
+|   |       
+|   +---JUICED - Textures
+|   |       cvint.dat
+|   |       hud_btnmash.lua
+|   |       juiced-ui.g_peg_pc
+|   |       juiced-ui.peg_pc
+|   |       juiced-ui.xtbl
+|   |       Juiced.png
+|   |       juiced_cursor_busy.ani
+|   |       juiced_cursor_link.cur
+|   |       juiced_cursor_normal.cur
+|   |       mod.ini
+|   |       ui_btnmash_nx.g_peg_pc
+|   |       ui_btnmash_nx.peg_pc
+|   |       ui_btnmash_ps5.g_peg_pc
+|   |       ui_btnmash_ps5.peg_pc
+|   |       ui_btnmash_sdk.g_peg_pc
+|   |       ui_btnmash_sdk.peg_pc
+|   |       ui_btnmash_xsx.g_peg_pc
+|   |       ui_btnmash_xsx.peg_pc
+|   |       
+|   +---JUICED - TU3 Mission Fixes
+|   |       em01.lua
+|   |       Juiced.png
+|   |       mod.ini
+|   |       rn07.lua
+|   |       
+|   \---JUICED - Vehicle Fixes
+|           car_4dr_taxi01.car_pc
+|           Juiced.png
+|           mod.ini
+|           truck_2dr_septic01.car_pc
+|           
++---patches
+|       JuicedSteamXDel.vcdiff
+|       xdelta3.exe
+|       
++---reshade-shaders
+|   +---Shaders
+|   |   |   Blending.fxh
+|   |   |   Bloom.fx
+|   |   |   Daltonize.fx
+|   |   |   Deband.fx
+|   |   |   DisplayDepth.fx
+|   |   |   DrawText.fxh
+|   |   |   LUT.fx
+|   |   |   Macros.fxh
+|   |   |   ReShade.fxh
+|   |   |   ReShadeUI.fxh
+|   |   |   TriDither.fxh
+|   |   |   UIMask.fx
+|   |   |   
+|   |   +---AstrayFX
+|   |   |   |   GloomAO.fx
+|   |   |   |   NFAA.fx
+|   |   |   |   
+|   |   |   \---OneShot
+|   |   +---FXShaders
+|   |   |   |   ACES.fxh
+|   |   |   |   AdaptiveTonemapper.fx
+|   |   |   |   ArcaneBloom.fxh
+|   |   |   |   ColorLab.fxh
+|   |   |   |   CRT_Lottes.fxh
+|   |   |   |   CRT_Yeetron.fx
+|   |   |   |   FramerateLimiter.fx
+|   |   |   |   KeyCodes.fxh
+|   |   |   |   MinimalColorGrading.fx
+|   |   |   |   TrackingRays.fx
+|   |   |   |   
+|   |   |   \---FXShaders
+|   |   |           API.fxh
+|   |   |           AspectRatio.fxh
+|   |   |           Blending.fxh
+|   |   |           Canvas.fxh
+|   |   |           Common.fxh
+|   |   |           Convolution.fxh
+|   |   |           Digits.fxh
+|   |   |           Dithering.fxh
+|   |   |           KeyCodes.fxh
+|   |   |           Math.fxh
+|   |   |           Tonemap.fxh
+|   |   |           Transform.fxh
+|   |   |           
+|   |   +---GShade-Shaders
+|   |   |       Censor.fxh
+|   |   |       DropShadow.fxh
+|   |   |       PPFX_SSDO.fx
+|   |   |       RetroTV.fxh
+|   |   |       Spotlight.fxh
+|   |   |       StageDepth.fxh
+|   |   |       
+|   |   +---qUINT
+|   |   |       qUINT_common.fxh
+|   |   |       qUINT_lightroom.fx
+|   |   |       qUINT_mxao.fx
+|   |   |       
+|   |   \---SweetFX
+|   |           DPX.fx
+|   |           FXAA.fxh
+|   |           SMAA.fxh
+|   |           Tonemap.fx
+|   |           
+|   \---Textures
+|       |   Dirt.png
+|       |   DirtA.png
+|       |   DirtOVB.png
+|       |   DirtOVR.png
+|       |   FontAtlas.png
+|       |   LensDB.png
+|       |   LensDB2.png
+|       |   LensDOV.png
+|       |   LensDUV.png
+|       |   LensSprite.png
+|       |   lut.png
+|       |   MagicBloom_Dirt.png
+|       |   ssdonoise.png
+|       |   Stage.png
+|       |   
+|       +---AstrayFX
+|       |       dummy
+|       |       
+|       +---FXShaders
+|       |       ArcaneBloom_Dirt.png
+|       |       Cursor.png
+|       |       DigitMap.png
+|       |       MagicBloom_Dirt.png
+|       |       MatCap.png
+|       |       NeoBloom_LensDirt.png
+|       |       NormalMap.png
+|       |       Overlay.png
+|       |       Pong.png
+|       |       Sketch_Shadow.png
+|       |       
+|       +---GShade-Shaders
+|       |       LayerStage.png
+|       |       lutDay.png
+|       |       lutNight.png
+|       |       pixelmask_960x480.png
+|       |       TV_Border.png
+|       |       
+|       \---SweetFX
+|               AreaTex.png
+|               Layer.png
+|               SearchTex.png
+|               
++---shaders
+|       2d_notex.vso_pc
+|       2d_tex.vso_pc
+|       lit_notex.pso_pc
+|       lit_notex.vso_pc
+|       lit_tex.pso_pc
+|       lit_tex.vso_pc
+|       notex.pso_pc
+|       notex_nolight.pso_pc
+|       resolve_depth.pso_pc
+|       resolve_depth.vso_pc
+|       resolve_depth_rawz.pso_pc
+|       resolve_depth_rawz.vso_pc
+|       tex.pso_pc
+|       tex_flat.pso_pc
+|       tex_flat.vso_pc
+|       transform_notex.vso_pc
+|       transform_tex.vso_pc
+|       
+\---videos
+        br08-01-screen.bik
+        escort_university_webcam.bik
+        limo_footage_green.bik
+        logo_thq_hd.bik
+        logo_volition_hd.bik
+        StrongArm_Tutorial.bik
+        TSSE-Intro-Presentation.bik
+        TSSP-INTRO-pt1.bik
+        vista_final_1.bik
+        vista_final_2.bik
+        vista_final_3.bik
+        vista_final_4.bik
+        vista_final_5.bik
+        

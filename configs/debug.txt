@@ -1,0 +1,462 @@
+[D3D9] D3D9 Hook: true
+[Bitmap] Installed owned render-target readbacks (including water).
+[Mempool] Patched permanent to 12582912
+[Mempool] Patched Bitmap_Image_Names_hashtable to 24000
+[Mempool] Patched Bitmap_Image_Names to 73728
+[DLL] SetProcessDPIAware result: TRUE
+[DLL] Fixing Default Texture
+[Mod] Patching Ultrawide HUD 1 
+[DLL] We can patch 2x Filtering.
+[MATH] Patching several math functions for better performance: SSE4
+[DLL] Calling Hooked WinMain.
+[DLL] Module name = E:\SteamLibrary\steamapps\common\Saints Row 2\sr2_pc.exe
+[DLL] Memory allocated to process at startup = 4095MB, memory free = 3647MB.
+[DLL] Patching openspy.
+[Debug] Patching GameRenderLoop...
+[Debug] Re-writing Debug_Print...
+[RPC] Attempting to initialize Discord RPC...
+[RPC] Discord RPC Initialization Succeeded!
+[RPC] Sending Info to Rich Presence.
+[Net] NAT Type: Moderate
+[Net] Fixing Network Adapter Binding...
+[Debug] Changing Lobby List...
+[Debug] Lobby Map 1 Found: sr2_mp_lobby02
+[Debug] Lobby Map 2 Found: sr2_mp_lobby03
+[DLL] Successfully loaded XInput DLL: xinput1_4.dll
+[Mod] Disabling Aim Assist while using mouse...
+[Debug] Replaced Tags controls with TagHook
+[Mod] Patching better player rotation for wardrobes.
+[Mod] Fixed zero-duration animation fade-outs (stale tagging pose).
+[Debug] DisableSprintCamShake..
+[Debug] Patching Better Handbrake Cam...
+[Debug] Patching Better Drive-by Cam...
+[Debug] Allow Toggle Crouch to work while walking...
+[Debug] Disable Camera Lock during climb...
+[Debug] Patching SR1CrouchCam...
+[Mod] Patching In TauntCancelling...
+[Mod] Patching In UseWeaponAfterEmpty...
+[Debug] Expanded perm mesh cpu to 2228224
+[Debug] Expanded animation to 34586624
+[Mod] Disabling Vignette...
+[Mod] Disabling Screen Blur...
+[Debug] Patching VanillaFXPlus...
+[Debug] FOV Multiplier: 1.000000,
+[Mod] Patching UHQScreenEffects at full quality...
+[Mod] Making AO Better...
+[DLL] Making ALT-TAB smoother...
+[Mod] Making loading screens slightly faster.
+[Debug] Patching amount of Shadow job threads to be 4
+[Debug] Setting the shadow map resolution to: 960x960
+[Debug] Window mode: borderless
+[Debug] Enabling better chat...
+[CHN_DBG] address of lua func 0x5F1CB5C0 
+[Mod] MouseUI: hooks installed.
+[Mod] Fixing Audio Device Assignment.
+[Debug] Fixing Frametime issues...
+[Mod] Patching MenuVersionNumber...
+[DLL] Executable profile: sr2_pc.exe -> E:\SteamLibrary\steamapps\common\Saints Row 2\loose.txt (configured=false)
+[DLL] Creating cache directory data from E:\SteamLibrary\steamapps\common\Saints Row 2\loose.txt
+[DLL] Adding contents of directory mods
+[DLL] Adding contents of directory mods/JUICED - Credits
+[DLL] Adding contents of directory mods/JUICED - Chunk Fixes
+[DLL] Adding contents of directory mods/JUICED - Strings
+[DLL] Adding contents of directory mods/JUICED - Lua Libraries
+[DLL] Adding contents of directory mods/JUICED - TU3 Mission Fixes
+[DLL] Adding contents of directory mods/JUICED - Shaders
+[DLL] Adding contents of directory mods/JUICED - Animations
+[DLL] Adding contents of directory mods/JUICED - Textures
+[DLL] Adding contents of directory mods/JUICED - Vehicle Fixes
+[DLL] Unable to find directory DLC
+[DLL] No loose modpack_save.txt found; using the vanilla save namespace.
+[Debug] Possible loose file conflicts:
+[Debug]     juiced.png
+[Debug]     mod.ini
+[DLL] Patching GOG No FPS Limit.
+[INTERNAL] - 0X0x520fb3] C:\Users\gunfa\AppData\Local\THQ\Saints Row 2
+[LOOSE_FILE] anims.vpp_pc
+[LOOSE_FILE] audio.vpp_pc
+[LOOSE_FILE] chunks1.vpp_pc
+[LOOSE_FILE] chunks2.vpp_pc
+[LOOSE_FILE] chunks3.vpp_pc
+[LOOSE_FILE] chunks4.vpp_pc
+[LOOSE_FILE] common.vpp_pc
+[LOOSE_FILE] cutscenes.vpp_pc
+[LOOSE_FILE] meshes.vpp_pc
+[LOOSE_FILE] music1.vpp_pc
+[LOOSE_FILE] music2.vpp_pc
+[LOOSE_FILE] music3.vpp_pc
+[LOOSE_FILE] music4.vpp_pc
+[LOOSE_FILE] pegs.vpp_pc
+[LOOSE_FILE] textures.vpp_pc
+[LOOSE_FILE] patch.vpp_pc
+[D3D9] CreateDevice succeeded - Device created
+[LOOSE_FILE] shaders\tex_flat.vso_pc
+[LOOSE_FILE] shaders\tex_flat.pso_pc
+[LOOSE_FILE] shaders\transform_tex.vso_pc
+[LOOSE_FILE] shaders\tex.pso_pc
+[LOOSE_FILE] shaders\transform_notex.vso_pc
+[LOOSE_FILE] shaders\notex.pso_pc
+[LOOSE_FILE] shaders\lit_tex.vso_pc
+[LOOSE_FILE] shaders\lit_tex.pso_pc
+[LOOSE_FILE] shaders\lit_notex.vso_pc
+[LOOSE_FILE] shaders\lit_notex.pso_pc
+[LOOSE_FILE] shaders\2d_tex.vso_pc
+[LOOSE_FILE] shaders\2d_notex.vso_pc
+[LOOSE_FILE] shaders\notex_nolight.pso_pc
+[Debug] SR2Ultrawide Refreshing HUD 1
+[Debug] SR2Ultrawide Refreshing HUD 3
+[Debug] SR2Ultrawide Refreshing HUD 2
+[Mod] Found 13 unique resolutions for adapter 0:
+[Mod]   640x480
+[Mod]   720x480
+[Mod]   720x576
+[Mod]   800x600
+[Mod]   1024x768
+[Mod]   1152x864
+[Mod]   1280x720
+[Mod]   1280x768
+[Mod]   1280x800
+[Mod]   1360x768
+[Mod]   1366x768
+[Mod]   1440x900
+[Mod]   1600x900
+[Mempool] Patched interface_gpu size to 14155776
+[LOOSE_FILE] bitmaps_pc
+[Modding] Relocated 16660 bitmap entries into stable dynamic storage (32768 entry limit)
+[INTERNAL] - 0X0x520fb3] Initializing NAT system.
+[INTERNAL] - 0X0x520fb3] GAMESPY: 0] CORE: Initializing NAT system.
+[INTERNAL] - 0X0x520fb3] Cleared error.
+[INTERNAL] - 0X0x520fb3] GAMESPY: 0] CORE: Cleared error.
+[INTERNAL] - 0X0x520fb3] Set state to 1.
+[INTERNAL] - 0X0x520fb3] GAMESPY: 0] CORE: Set state to 1.
+[LOOSE_FILE] mods/JUICED - Shaders\shaders_pc
+[Mod] Patching shaders_pc to remove data\shaders\standard\sr2-pixelate_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-additivedecal1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend1-ns_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend1-ns_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend1-ns_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend1-ns_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend1_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend2-ns_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend2-ns_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend2-ns_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend2-ns_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend2_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend2_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend2_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blend2_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple1_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple2_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple2_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple2_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple2_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple3_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple3_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple3_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple3_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple4_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple4_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple4_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-blendsimple4_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-cloth1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-cloth1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-cloth1_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-cloth1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-cloth2_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-cloth2_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-cloth2_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-cloth2_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-decal1_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-decal1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-flatreflect1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-flatreflect1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-flatreflect1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-floatingdecal1_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-floatingdecal1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-glass1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-glass1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-glass3_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-glass3_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-glass3_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-glass3_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-makeup1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-makeup1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-moon_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-parallax1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-parallax1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-parallax1_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-parallax1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simple1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simple1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simple1_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simple1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simple2_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simple2_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simpledecal1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simpledecal1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simpledecal1_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simpledecal1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simplediffusedecal_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simplediffusedecal_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simplediffusedecal_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-simplediffusedecal_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-standard-ns_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-standard-ns_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-standard-ns_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-standard-ns_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-standard_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-standard_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-standard_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-standard_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-street1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-streetsimple1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-streetsimple1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-streetsimple1_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-streetsimple1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-sun1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-tagging1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-tattoo1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-tattoo1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-tod-window1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-tod-window3_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-tod-window3_juiced_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-tod-window4_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-tod-window4_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-treeleaves_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\bb-treetrunk_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr-twotonediffuse_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr-twotonediffuse_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr-twotonediffuse_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr-twotonediffuse_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-hair2_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-hair2_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-hair2_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-hair2_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-hair3_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-hair3_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-hair3_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-hair3_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-illumscroll1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-illumscroll1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-illumscroll1_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-illumscroll1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-mptagging_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-mptagging_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-mptagging_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-mptagging_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-rampingdecal1_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-rampingdecal1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-simple-tod-window4_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-simple-tod-window4_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-simple-tod-window4_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-simple-tod-window4_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-simplescroll1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-simplescroll1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-simplescroll1_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-simplescroll1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-simplesign_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-simplesign_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-simplesign_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-simplesign_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-skin1_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-skin1_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-skyboxmountains1_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-twotonediffusedecal_c.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-twotonediffusedecal_mc.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-twotonediffusedecal_ms.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-twotonediffusedecal_s.fxo_pc
+[LOOSE_FILE] mods/JUICED - Shaders\sr2-water3_s.fxo_pc
+[LOOSE_FILE] shaders\resolve_depth.vso_pc
+[LOOSE_FILE] shaders\resolve_depth.pso_pc
+[LOOSE_FILE] mods/JUICED - Strings\patch_us.le_strings
+[LOOSE_FILE] mods/JUICED - Strings\juiced_US.le_strings
+[LOOSE_FILE] mods/JUICED - Strings\juiced_US.cxt
+[XTBL] Removed ui_ctrl_360_btn_a from ui_bms_10
+[XTBL] Successfully added ui_ctrl_360_btn_a to ui_bms_01
+[XTBL] Removed ui_ctrl_360_btn_x from ui_bms_10
+[XTBL] Successfully added ui_ctrl_360_btn_x to ui_bms_01
+[XTBL] Removed ui_ctrl_ps3_btn_cross from ui_bms_10
+[XTBL] Successfully added ui_ctrl_ps3_btn_cross to ui_bms_01
+[XTBL] Removed ui_ctrl_360_dpad_lr from ui_bms_10
+[XTBL] Successfully added ui_ctrl_360_dpad_lr to ui_bms_00
+[XTBL] Removed ui_ctrl_360_dpad_ud from ui_bms_10
+[XTBL] Successfully added ui_ctrl_360_dpad_ud to ui_bms_00
+[XTBL] Successfully created ui_ctrl_pc_dpad_lr_juiced in ui_bms_10
+[XTBL] Successfully created ui_ctrl_pc_dpad_up_juiced in ui_bms_10
+[XTBL] XML modification completed for bitmap sheets
+[LOOSE_FILE] mods/JUICED - Textures\juiced-ui.xtbl
+[LOOSE_FILE] mods/JUICED - Lua Libraries\mouse_ui.lua
+[LUA] MouseUI: mouse_ui.lua loaded
+[LOOSE_FILE] mods/JUICED - Lua Libraries\juiced_vint_lib.lua
+[LUA] Dialog Init Start()
+[LUA] Assigned new menu ID: 17
+[LOOSE_FILE] mods/JUICED - Textures\juiced-ui.peg_pc
+[LOOSE_FILE] mods/JUICED - Textures\juiced-ui.g_peg_pc
+[LOOSE_FILE] mods/JUICED - Textures\juiced-ui.peg_pc
+[LOOSE_FILE] mods/JUICED - Textures\juiced-ui.g_peg_pc
+[LOOSE_FILE] voice_pc
+[LOOSE_FILE] preload.tbl
+[LOOSE_FILE] preload_anim.tbl
+[LOOSE_FILE] mods/JUICED - Animations\cust_cs_chse_hair_face.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\cust_cs_stnd.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_1h_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_1h_sd_topt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ak_jm_air.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ak_jm_jump.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ak_jm_land.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ak_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ak_sd_topt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_bs_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_bs_pt_to_sd.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_bs_sd_topt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_bs_uniq_slp.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_angry.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_blank.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_death.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_death_b.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_disgusted.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_dopey.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_evil.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_fearful.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_grumpy.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_happy.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_haughty.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_inebriated.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_insane.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_joyful.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_mellow.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_pain.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_pain_b.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_pain_c.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_quizzical.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_roguish.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_sad.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_scared.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_sleepy.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_smarmy.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_sneer.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_face_surprised.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_cr_fire.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_cr_relmv.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_cr_rload.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_cr_to_rd.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_jm_air.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_jm_jump.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_jm_land.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_rd_fire.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_rd_to_sd.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_relmv.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_mng_sd_to_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ps_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_ps_sd_topt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_psd_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_psd_relmv.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_psd_sd_topt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_rl_jog.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_rl_pt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_rl_sd_topt.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_rl_sd_torun.anim_pc
+[LOOSE_FILE] mods/JUICED - Animations\gml1_rl_sd_towlk.anim_pc
+[INTERNAL] - 0X0x520fb3] Cleared error.
+[INTERNAL] - 0X0x520fb3] GAMESPY: 109] CORE: Cleared error.
+[INTERNAL] - 0X0x520fb3] Initializing Modules.
+[INTERNAL] - 0X0x520fb3] GAMESPY: 109] CORE: Initializing Modules.
+[INTERNAL] - 0X0x520fb3] Set state to 2.
+[INTERNAL] - 0X0x520fb3] GAMESPY: 109] CORE: Set state to 2.
+[OUTFITS] GOTR not detected - IdolNinja's Funk not found
+[CHEATS] GOTR not detected - Chainsaw Launcher not found
+[XTBL] All XTBL files processed. GOTR status: NOT DETECTED. Disabling hook.
+[Mod] Calling CreateDFEngine.
+[Mod] Found 0 billboard files
+[VINT] Parsed 19 cvint rules from mods/JUICED - Textures\cvint.dat
+[Debug] REPO: v9.3.2
+[LUA] city_load_init 
+[LUA] city_load_INFO rn02 
+[LUA] images.img1: ui_mainmenu_load_rn02_01.tga
+[LUA] images.img2: ui_mainmenu_load_rn02_02.tga
+[LUA] images.img3: ui_mainmenu_load_rn02_03.tga
+[INTERNAL] - 0X0x541d3e] sr2_chunk093_ALT_al
+[INTERNAL] - 0X0x541d3e] sr2_chunk104_ALT_al
+[INTERNAL] - 0X0x541d3e] sr2_chunk104_FIN_al
+[INTERNAL] - 0X0x541d3e] sr2_intprmismethlab01_empty_al
+[INTERNAL] - 0X0x541d3e] sr2_intprmismethlab03_empty_al
+[INTERNAL] - 0X0x541d3e] sr2_intprmismethlab04_empty_al
+[LUA] city_load_CLEANUP 
+[LUA] hud_mayhem_init()
+[LUA] Initializing hud healthbars
+[LUA] anim_in_complete 
+[LUA] hud_gsi_open()
+[Debug] Exceeded frame delay in metric sim_frame (2004.93ms)
+[Debug] Exceeded frame delay in metric gameplay_do_frame:1 (2004.40ms)
+[Debug] Exceeded frame delay in metric sim_frame:1,2,3 (2003.45ms)
+[Debug] Exceeded frame delay in metric wait-4-sim (2005.53ms)
+[Debug] Exceeded frame delay in metric sim_frame (2005.97ms)
+[Debug] Exceeded frame delay in metric gameplay_do_frame:1 (2005.39ms)
+[Debug] Exceeded frame delay in metric sim_frame:1,2,3 (2004.40ms)
+[Debug] Exceeded frame delay in metric wait-4-sim (2007.07ms)
+[LUA] anim_in_complete 
+[LUA] anim_in_complete 
+[LUA] hud_gsi_open()
+[Debug] Exceeded frame delay in metric sim_frame (2004.54ms)
+[Debug] Exceeded frame delay in metric gameplay_do_frame:1 (2004.00ms)
+[Debug] Exceeded frame delay in metric sim_frame:1,2,3 (2003.17ms)
+[Debug] Exceeded frame delay in metric wait-4-sim (2005.01ms)
+[LUA] anim_in_complete 
+[Debug] Exceeded frame delay in metric sim_frame (2006.71ms)
+[Debug] Exceeded frame delay in metric gameplay_do_frame:1 (2006.19ms)
+[Debug] Exceeded frame delay in metric sim_frame:1,2,3 (2005.00ms)
+[Debug] Exceeded frame delay in metric wait-4-sim (2007.76ms)
+[LUA] anim_in_complete 
+[LUA] anim_in_complete 
+[LUA] anim_in_complete 
+[LUA] anim_in_complete 
+[LUA] anim_in_complete 
+[LUA] anim_in_complete 
+[LUA] hud_gsi_open()
+[Debug] Exceeded frame delay in metric sim_frame (2004.51ms)
+[Debug] Exceeded frame delay in metric gameplay_do_frame:1 (2003.92ms)
+[Debug] Exceeded frame delay in metric sim_frame:1,2,3 (2003.05ms)
+[Debug] Exceeded frame delay in metric wait-4-sim (2005.37ms)
+[LUA] anim_in_complete 
+[LUA] team 2
+[LUA] mission_number 5
+[LUA] image_base nil
+[LUA] hud_gsi_open()
+[Debug] Exceeded frame delay in metric sim_frame (2005.72ms)
+[Debug] Exceeded frame delay in metric gameplay_do_frame:1 (2005.13ms)
+[Debug] Exceeded frame delay in metric sim_frame:1,2,3 (2003.43ms)
+[Debug] Exceeded frame delay in metric wait-4-sim (2006.56ms)
+[Debug] Exceeded frame delay in metric sim_frame (2005.08ms)
+[Debug] Exceeded frame delay in metric gameplay_do_frame:1 (2004.57ms)
+[Debug] Exceeded frame delay in metric sim_frame:1,2,3 (2003.56ms)
+[Debug] Exceeded frame delay in metric wait-4-sim (2006.09ms)
+[LUA] anim_in_complete 
+[LUA] anim_in_complete 
+[LUA] anim_in_complete 
+[LUA] anim_in_complete 
+[LUA] anim_in_complete 
+[LUA] anim_in_complete 
+[LUA] anim_in_complete 
+[LUA] anim_in_complete 
+[LUA] hud_gsi_open()
+[Debug] Exceeded frame delay in metric sim_frame (2006.45ms)
+[Debug] Exceeded frame delay in metric gameplay_do_frame:1 (2005.90ms)
+[Debug] Exceeded frame delay in metric sim_frame:1,2,3 (2005.02ms)
+[Debug] Exceeded frame delay in metric wait-4-sim (2007.00ms)
+[Debug] Exceeded frame delay in metric sim_frame (2004.41ms)
+[Debug] Exceeded frame delay in metric gameplay_do_frame:1 (2003.52ms)
+[Debug] Exceeded frame delay in metric sim_frame:1,2,3 (2002.56ms)
+[Debug] Exceeded frame delay in metric wait-4-sim (2004.92ms)
+[Debug] Exceeded frame delay in metric sim_frame (2005.46ms)
+[Debug] Exceeded frame delay in metric gameplay_do_frame:1 (2004.95ms)
+[Debug] Exceeded frame delay in metric sim_frame:1,2,3 (2003.96ms)
+[Debug] Exceeded frame delay in metric wait-4-sim (2005.99ms)
+[INTERNAL] - 0X0x541d3e] Canceling NAT with conn 
+[INTERNAL] - 0X0x541d3e] GAMESPY: 189412] CORE: Canceling NAT with conn 

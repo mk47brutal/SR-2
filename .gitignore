@@ -1,0 +1,27 @@
+# Saints Row 2 game files
+*.exe
+*.dll
+*.asi
+*.dll
+*.xtbl
+*.vpp
+*.vpp_pc
+*.str2_pc
+*.cache
+*.bin
+*.arc
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# Build / temporary files
+bin/
+obj/
+build/
+dist/
+node_modules/
+
+# Logs
+*.log
