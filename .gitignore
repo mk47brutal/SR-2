@@ -1,9 +1,7 @@
-# Saints Row 2 game files
+# Saints Row 2 game binaries
 *.exe
 *.dll
 *.asi
-*.dll
-*.xtbl
 *.vpp
 *.vpp_pc
 *.str2_pc
