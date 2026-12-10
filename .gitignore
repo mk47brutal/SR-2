@@ -14,7 +14,7 @@
 *.7z
 *.rar
 
-# Build / temporary files
+# Build files
 bin/
 obj/
 build/
